@@ -150,15 +150,6 @@ system_ext/priv-app/ShannonRcs/ShannonRcs.apk;PRESIGNED
 # Permissions
 system_ext/etc/permissions/privapp-permissions-google-se.xml:system_ext/etc/permissions/privapp-permissions-google-se-lineage.xml
 
-# Quick Share extension
-system_ext/bin/mosey_server
-system_ext/etc/default-permissions/default-permissions-com.google.android.mosey.xml
-system_ext/etc/init/mosey.rc
-system_ext/etc/permissions/privapp-permissions-com.google.android.mosey.xml
-system_ext/etc/vintf/manifest/manifest_mosey.xml
-system_ext/lib64/libmosey_daemon_ffi.so
-system_ext/priv-app/MoseyApp/MoseyApp.apk
-
 # Radio
 system_ext/etc/default-permissions/default-permissions-euiccpixel.xml
 system_ext/etc/permissions/com.android.omadm.radioconfig.xml
